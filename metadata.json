@@ -1,0 +1,6 @@
+{
+  "name": "FormReady",
+  "description": "Free 100% private Indian exam form photo, signature, and PDF resizer for SSC, UPSC, Railway RRB, Bihar Police, NEET, CUET, and PAN Card. Files never leave your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
